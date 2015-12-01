@@ -7,8 +7,6 @@ Issues for GA:
     - RFE: given a collection of OpenShift templates (or Kubernetes JSON files) apply them all in service order first
 - [#252](https://github.com/projectatomic/atomicapp/issues/252)
     - Add a `USER` in atomicapp image
-- [#358](https://github.com/projectatomic/atomicapp/issues/358)
-    - Only one openshift template artifact processed
 - [#295](https://github.com/projectatomic/atomicapp/issues/295)
     - RFE: openshift: automatically create a routeConfig from a prameter
 - [#285](https://github.com/projectatomic/atomicapp/issues/285)
@@ -61,3 +59,6 @@ Issues for GA:
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
 
+## Assigned to kadel in order of priority (high to low)
+- [#358](https://github.com/projectatomic/atomicapp/issues/358)
+    - Only one openshift template artifact processed
