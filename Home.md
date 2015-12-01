@@ -40,8 +40,8 @@ Issues for GA:
 ## Assigned to dustymabe in order of priority (high to low)
 - [#159](https://github.com/projectatomic/atomicapp/issues/159)
     - Atomicapp image "LABEL INSTALL" should prepare to run rather than unpack
-- [#184](https://github.com/projectatomic/atomicapp/issues/184)
-    - "Install" UX/workflow
+- ~~[#184](https://github.com/projectatomic/atomicapp/issues/184)~~
+    - ~~"Install" UX/workflow~~
 - [#321](https://github.com/projectatomic/atomicapp/issues/321)
     - "Refactor OpenShift provider"
 - [#396](https://github.com/projectatomic/atomicapp/issues/396)
