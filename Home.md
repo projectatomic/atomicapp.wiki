@@ -26,8 +26,8 @@ Issues for GA:
     - We need an implementation of Nulecule's Storage Requirements
 - [#134](https://github.com/projectatomic/atomicapp/issues/134)
     - refactor logging
-- [#397](https://github.com/projectatomic/atomicapp/issues/397)
-    - Changing namespace format to namespace_IMAGENAME_hashvalue
+- ~~[#397](https://github.com/projectatomic/atomicapp/issues/397)~~
+    - ~~Changing namespace format to namespace_IMAGENAME_hashvalue~~
 - [#398](https://github.com/projectatomic/atomicapp/issues/398)
     - Nested atomicapp applications error on the same namespace
 - [#378](https://github.com/projectatomic/atomicapp/issues/378)
