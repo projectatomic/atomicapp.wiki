@@ -54,8 +54,8 @@ Issues for GA:
     - Bring back install to destination from Nulecule metadata
 
 ## Assigned to rtnpro in order of priority (high to low)
-- [#332](https://github.com/projectatomic/atomicapp/issues/332)
-    - Should ordering matter for options?
+- ~~[#332](https://github.com/projectatomic/atomicapp/issues/332)~~
+    - ~~Should ordering matter for options?~~
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
 
