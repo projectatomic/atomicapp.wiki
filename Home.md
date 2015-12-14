@@ -43,7 +43,7 @@ Issues for GA:
 - ~~[#184](https://github.com/projectatomic/atomicapp/issues/184)~~
     - ~~"Install" UX/workflow~~
 - [#321](https://github.com/projectatomic/atomicapp/issues/321)
-    - "Refactor OpenShift provider"
+    - "OpenShift Integration support"
 - [#396](https://github.com/projectatomic/atomicapp/issues/396)
     - Disable option to stop from a Nulecule image name
 - [#290](https://github.com/projectatomic/atomicapp/issues/290)
