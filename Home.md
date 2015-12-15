@@ -16,7 +16,7 @@ Issues for GA:
 
 ## Assigned to multiple people group
 - [#319](https://github.com/projectatomic/atomicapp/issues/319)     --> assigned to dustymabe
-    - [#421](https://github.com/projectatomic/atomicapp/issues/421) --> assigned to cdrage 
+    - [#421](https://github.com/projectatomic/atomicapp/issues/421) --> assigned to rtnpro 
     - [#428](https://github.com/projectatomic/atomicapp/issues/428) --> assigned to kadel
     - [#429](https://github.com/projectatomic/atomicapp/issues/429) --> assigned to kadel
     - Remove running components if one component fails
