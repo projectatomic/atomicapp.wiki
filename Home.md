@@ -5,8 +5,8 @@ Issues for GA:
 ## Unassigned
 - [#18](https://github.com/projectatomic/atomicapp/issues/18)
     - RFE: given a collection of OpenShift templates (or Kubernetes JSON files) apply them all in service order first
-- [#252](https://github.com/projectatomic/atomicapp/issues/252)
-    - Add a `USER` in atomicapp image
+- ~~[#252](https://github.com/projectatomic/atomicapp/issues/252)~~
+    - ~~Add a `USER` in atomicapp image~~
 - [#295](https://github.com/projectatomic/atomicapp/issues/295)
     - RFE: openshift: automatically create a routeConfig from a prameter
 - [#285](https://github.com/projectatomic/atomicapp/issues/285)
