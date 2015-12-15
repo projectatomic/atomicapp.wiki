@@ -60,5 +60,5 @@ Issues for GA:
     - Refactor ANSWERS to improve support for nested Nulecule applications
 
 ## Assigned to kadel in order of priority (high to low)
-- [#358](https://github.com/projectatomic/atomicapp/issues/358)
+- [#358](https://github.com/projectatomic/atomicapp/issues/358) --> Might be fixed by openshift API work
     - Only one openshift template artifact processed
