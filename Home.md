@@ -42,8 +42,12 @@ Issues for GA:
     - Atomicapp image "LABEL INSTALL" should prepare to run rather than unpack
 - ~~[#184](https://github.com/projectatomic/atomicapp/issues/184)~~
     - ~~"Install" UX/workflow~~
-- [#321](https://github.com/projectatomic/atomicapp/issues/321)
-    - "OpenShift Integration support"
+- ~~[#321](https://github.com/projectatomic/atomicapp/issues/321)~~
+    - ~~"OpenShift Integration support"~~
+- [#461](https://github.com/projectatomic/atomicapp/issues/461)
+    - native openshift: support for nested nulecule applications
+- [#462](https://github.com/projectatomic/atomicapp/issues/462)
+    - native openshift: support for passing in answers.conf
 - [#396](https://github.com/projectatomic/atomicapp/issues/396)
     - Disable option to stop from a Nulecule image name
 - [#290](https://github.com/projectatomic/atomicapp/issues/290)
