@@ -52,14 +52,15 @@ Issues for GA:
     - Disable option to stop from a Nulecule image name
 - [#290](https://github.com/projectatomic/atomicapp/issues/290)
     - document the behavior of `atomicapp verbs` and the states an atomicapp may have
-- [#389](https://github.com/projectatomic/atomicapp/issues/389)
-    - Stopping on Docker provider should remove the containers
+
 - [#400](https://github.com/projectatomic/atomicapp/issues/400)
     - Bring back install to destination from Nulecule metadata
 
 ## Assigned to rtnpro in order of priority (high to low)
 - ~~[#332](https://github.com/projectatomic/atomicapp/issues/332)~~
     - ~~Should ordering matter for options?~~
+- ~~[#389](https://github.com/projectatomic/atomicapp/issues/389)~~
+    - ~~Stopping on Docker provider should remove the containers~~
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
 
