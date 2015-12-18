@@ -70,3 +70,5 @@ Issues for GA:
     - Implement stop for OpenShift API provider
 - [#459](https://github.com/projectatomic/atomicapp/issues/459)
     - Add unit tests for OpenShift API provider
+- [#295](https://github.com/projectatomic/atomicapp/issues/295)
+    - RFE: openshift: automatically create a routeConfig from a prameter
