@@ -60,13 +60,13 @@ Issues for GA:
     - Stopping on Docker provider should remove the containers
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
+- ~~[#459](https://github.com/projectatomic/atomicapp/issues/459)~~
+    - ~~Add unit tests for OpenShift API provider~~
 
 ## Assigned to kadel in order of priority (high to low)
 - [#358](https://github.com/projectatomic/atomicapp/issues/358) --> Might be fixed by openshift API work
     - Only one openshift template artifact processed
 - [#458](https://github.com/projectatomic/atomicapp/issues/458)
     - Implement stop for OpenShift API provider
-- [#459](https://github.com/projectatomic/atomicapp/issues/459)
-    - Add unit tests for OpenShift API provider
 - [#295](https://github.com/projectatomic/atomicapp/issues/295)
     - RFE: openshift: automatically create a routeConfig from a prameter
