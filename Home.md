@@ -20,16 +20,18 @@ Issues for GA:
     - Remove running components if one component fails
 
 ## Assigned to cdrage in order of priority (high to low)
-- [#62](https://github.com/projectatomic/atomicapp/issues/62)
+- [#62](https://github.com/projectatomic/atomicapp/issues/62) 
     - We need an implementation of Nulecule's Storage Requirements
+    - __STATUS: COMPLETED, AWAITING REVIEW__
 - [#134](https://github.com/projectatomic/atomicapp/issues/134)
     - refactor logging
+    - __STATUS: COMPLETED, AWAITING REVIEW__
 - ~~[#397](https://github.com/projectatomic/atomicapp/issues/397)~~
     - ~~Changing namespace format to namespace_IMAGENAME_hashvalue~~
 - [#398](https://github.com/projectatomic/atomicapp/issues/398)
     - Nested atomicapp applications error on the same namespace
-- [#378](https://github.com/projectatomic/atomicapp/issues/378)
-    - You should be able to provide a default provider within Nulecule
+- ~~[#378](https://github.com/projectatomic/atomicapp/issues/378)~~
+    - ~~You should be able to provide a default provider within Nulecule~~ assigned to @rtnpro
 - ~~[#380](https://github.com/projectatomic/atomicapp/issues/380)~~
     - ~~If there's only one provider, provided, we should default to it.~~
 - [#331](https://github.com/projectatomic/atomicapp/issues/331)
