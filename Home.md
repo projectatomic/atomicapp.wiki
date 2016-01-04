@@ -46,8 +46,8 @@ Issues for GA:
     - native openshift: support for nested nulecule applications
 - [#462](https://github.com/projectatomic/atomicapp/issues/462)
     - native openshift: support for passing in answers.conf
-- [#396](https://github.com/projectatomic/atomicapp/issues/396)
-    - Disable option to stop from a Nulecule image name
+- ~~[#396](https://github.com/projectatomic/atomicapp/issues/396)~~
+    - ~~Disable option to stop from a Nulecule image name~~
 - [#290](https://github.com/projectatomic/atomicapp/issues/290)
     - document the behavior of `atomicapp verbs` and the states an atomicapp may have
 - ~~[#400](https://github.com/projectatomic/atomicapp/issues/400)~~
