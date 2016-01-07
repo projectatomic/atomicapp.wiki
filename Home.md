@@ -20,9 +20,8 @@ Issues for GA:
     - Remove running components if one component fails
 
 ## Assigned to cdrage in order of priority (high to low)
-- [#62](https://github.com/projectatomic/atomicapp/issues/62) 
-    - We need an implementation of Nulecule's Storage Requirements
-    - __STATUS: COMPLETED, AWAITING REVIEW__
+- ~~[#62](https://github.com/projectatomic/atomicapp/issues/62)~~ 
+    - ~~We need an implementation of Nulecule's Storage Requirements~~
 - [#134](https://github.com/projectatomic/atomicapp/issues/134)
     - refactor logging
     - __STATUS: COMPLETED, AWAITING REVIEW__
