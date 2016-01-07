@@ -33,9 +33,8 @@ Issues for GA:
 - [#378](https://github.com/projectatomic/atomicapp/issues/378)
     - You should be able to provide a default provider within Nulecule assigned to @rtnpro
     - __STATUS: RE-ASSIGNED TO @rtnpro__
-- [#380](https://github.com/projectatomic/atomicapp/issues/380)
-    - If there's only one provider, provided, we should default to it.
-    - __STATUS: COMPLETED AND CLOSED__
+- ~~[#380](https://github.com/projectatomic/atomicapp/issues/380)~~
+    - ~~If there's only one provider, provided, we should default to it.~~
 - [#331](https://github.com/projectatomic/atomicapp/issues/331)
     - Different set of config data passed from NuleculeBase config to providers.
 
