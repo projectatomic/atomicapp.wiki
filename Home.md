@@ -25,9 +25,8 @@ Issues for GA:
 - [#134](https://github.com/projectatomic/atomicapp/issues/134)
     - refactor logging
     - __STATUS: COMPLETED, AWAITING REVIEW__
-- [#397](https://github.com/projectatomic/atomicapp/issues/397)
-    - Changing namespace format to namespace_IMAGENAME_hashvalue
-    - __STATUS: COMPLETED AND CLOSED__
+- ~~[#397](https://github.com/projectatomic/atomicapp/issues/397)~~
+    - ~~Changing namespace format to namespace_IMAGENAME_hashvalue~~
 - [#398](https://github.com/projectatomic/atomicapp/issues/398)
     - Nested atomicapp applications error on the same namespace
 - [#378](https://github.com/projectatomic/atomicapp/issues/378)
