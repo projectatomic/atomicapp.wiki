@@ -58,6 +58,7 @@ Issues for GA:
     - ~~Should ordering matter for options?~~
 - [#389](https://github.com/projectatomic/atomicapp/issues/389)
     - Stopping on Docker provider should remove the containers
+    - __STATUS: POSTPONED - > Technical limitations mean we can't do this right now__
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
 - ~~[#459](https://github.com/projectatomic/atomicapp/issues/459)~~
