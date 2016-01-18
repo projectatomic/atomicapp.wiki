@@ -44,8 +44,6 @@ Issues for GA:
     - ~~"Install" UX/workflow~~
 - ~~[#321](https://github.com/projectatomic/atomicapp/issues/321)~~
     - ~~"OpenShift Integration support"~~
-- [#461](https://github.com/projectatomic/atomicapp/issues/461)
-    - native openshift: support for nested nulecule applications
 - [#462](https://github.com/projectatomic/atomicapp/issues/462)
     - native openshift: support for passing in answers.conf
 - ~~[#396](https://github.com/projectatomic/atomicapp/issues/396)~~
@@ -64,6 +62,8 @@ Issues for GA:
     - Refactor ANSWERS to improve support for nested Nulecule applications
 - ~~[#459](https://github.com/projectatomic/atomicapp/issues/459)~~
     - ~~Add unit tests for OpenShift API provider~~
+- ~~[#461](https://github.com/projectatomic/atomicapp/issues/461)~~
+    - ~~native openshift: support for nested nulecule applications~~
 
 ## Assigned to kadel in order of priority (high to low)
 - ~~[#358](https://github.com/projectatomic/atomicapp/issues/358) --> Might be fixed by openshift API work~~
