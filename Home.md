@@ -29,9 +29,6 @@ Issues for GA:
     - ~~Changing namespace format to namespace_IMAGENAME_hashvalue~~
 - [#398](https://github.com/projectatomic/atomicapp/issues/398)
     - Nested atomicapp applications error on the same namespace
-- [#378](https://github.com/projectatomic/atomicapp/issues/378)
-    - You should be able to provide a default provider within Nulecule assigned to @rtnpro
-    - __STATUS: RE-ASSIGNED TO @rtnpro__
 - ~~[#380](https://github.com/projectatomic/atomicapp/issues/380)~~
     - ~~If there's only one provider, provided, we should default to it.~~
 - [#331](https://github.com/projectatomic/atomicapp/issues/331)
@@ -65,6 +62,8 @@ Issues for GA:
     - ~~Add unit tests for OpenShift API provider~~
 - ~~[#461](https://github.com/projectatomic/atomicapp/issues/461)~~
     - ~~native openshift: support for nested nulecule applications~~
+- [#378](https://github.com/projectatomic/atomicapp/issues/378)
+    - You should be able to provide a default provider within Nulecule assigned to @rtnpro
 
 ## Assigned to kadel in order of priority (high to low)
 - ~~[#358](https://github.com/projectatomic/atomicapp/issues/358) --> Might be fixed by openshift API work~~
