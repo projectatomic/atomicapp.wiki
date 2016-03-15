@@ -1,0 +1,11 @@
+Atomic App Init (rtnpro working on this)
+
+Merging of Openshift and Kubernetes API Code
+
+Storage Issues raised by Jberkus (path in the requirement in Nulecule and this should automatically show up in the application)
+
+Ditch reliance on Docker Daemon inside the Atomic App Container
+
+
+
+
