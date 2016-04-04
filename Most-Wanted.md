@@ -8,6 +8,8 @@ Ditch reliance on Docker Daemon inside the Atomic App Container
 
 Validation of Nulecule files within Atomic App (https://github.com/projectatomic/atomicapp/issues/349)
 
+Check status of target environment before deploy (https://github.com/projectatomic/atomicapp/issues/501)
+
 
 
 
