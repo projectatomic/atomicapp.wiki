@@ -6,6 +6,8 @@ Storage Issues raised by Jberkus (path in the requirement in Nulecule and this s
 
 Ditch reliance on Docker Daemon inside the Atomic App Container
 
+Validation of Nulecule files within Atomic App (https://github.com/projectatomic/atomicapp/issues/349)
+
 
 
 
