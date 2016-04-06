@@ -5,10 +5,6 @@ Issues for GA:
 ## Unassigned
 - [#18](https://github.com/projectatomic/atomicapp/issues/18)
     - RFE: given a collection of OpenShift templates (or Kubernetes JSON files) apply them all in service order first
-- ~~[#252](https://github.com/projectatomic/atomicapp/issues/252)~~
-    - ~~Add a `USER` in atomicapp image~~
-- [#285](https://github.com/projectatomic/atomicapp/issues/285)
-    - document/extend placeholder file handling doc
 - [#296](https://github.com/projectatomic/atomicapp/issues/296)
     - doc: patterns for using Nulecule Spec
 
