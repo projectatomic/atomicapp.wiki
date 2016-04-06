@@ -30,8 +30,6 @@ Issues for GA:
     - __STATUS: POSTPONED - > Technical limitations mean we can't do this right now__
 - [#423](https://github.com/projectatomic/atomicapp/issues/423)
     - Refactor ANSWERS to improve support for nested Nulecule applications
-- [#378](https://github.com/projectatomic/atomicapp/issues/378)
-    - You should be able to provide a default provider within Nulecule assigned to @rtnpro
 
 ## Assigned to kadel in order of priority (high to low)
 - [#295](https://github.com/projectatomic/atomicapp/issues/295)
