@@ -17,13 +17,6 @@ Issues for GA:
 - [#398](https://github.com/projectatomic/atomicapp/issues/398)
     - Nested atomicapp applications error on the same namespace
 
-
-
-## Assigned to dustymabe in order of priority (high to low)
-
-- [#462](https://github.com/projectatomic/atomicapp/issues/462)
-    - native openshift: support for passing in answers.conf
-
 ## Assigned to rtnpro in order of priority (high to low)
 - [#389](https://github.com/projectatomic/atomicapp/issues/389)
     - Stopping on Docker provider should remove the containers
