@@ -1,6 +1,6 @@
 Atomic App Init (rtnpro working on this)
 
-Merging of Openshift and Kubernetes API Code
+Merging of Openshift and Kubernetes API Code (cdrage working on this)
 
 Storage Issues raised by Jberkus (path in the requirement in Nulecule and this should automatically show up in the application)
 
